@@ -1,0 +1,9 @@
+init_config:
+
+instances:
+  - mac: "C6:CB:0E:95:ED:F0"
+    min_collection_interval: 60
+    scan_timeout: 20
+    tags:
+      - sensor:tp350s-edf0
+      - room:dining_room
